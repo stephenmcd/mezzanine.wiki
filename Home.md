@@ -12,3 +12,6 @@ This would be an enormous win for the flexibility of Mezzanine. The basic idea i
 WIP underway - https://github.com/stephenmcd/mezzanine/issues/1250
 
 This should also involve reviewing our default settings.py, comparing it to Django's template project's settings.py, and bring them into line as much as possible.
+
+# Upgrade to TinyMCE4
+This is a matter of integrating https://github.com/alexhill/TinyMezzCE4 into Mezzanine.
